@@ -1,0 +1,3227 @@
+[
+  {
+    "recognitionResult": {
+      "transcript": "Hello."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "Hello! I'm the Sunday Mobile Assistant.",
+      "turnIndex": 1
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " I can help with your account. To get started",
+      "turnIndex": 1
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": ", could you please provide your phone number or account",
+      "turnIndex": 1
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " ID?",
+      "turnIndex": 1
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 1,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "defaultVariables": {
+                  "features": {
+                    "feature_list": [
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "100 minutes to select international destinations.",
+                        "id": "F001",
+                        "monthly_cost": 10,
+                        "name": "International Calling Pack",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/F001",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires Starter Data Plan or Unlimited Data Plan.",
+                        "data_allowance": "5GB for Hotspot",
+                        "description": "Adds 5GB of data for mobile hotspot usage.",
+                        "id": "F002",
+                        "monthly_cost": 12,
+                        "name": "Mobile Hotspot Add-on (5GB)",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "Visual voicemail and extended storage.",
+                        "id": "F003",
+                        "monthly_cost": 5,
+                        "name": "Premium Voicemail",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires active plan and eligible device.",
+                        "description": "Covers accidental damage and extended warranty for one device.",
+                        "id": "F004",
+                        "monthly_cost": 11.99,
+                        "name": "Device Protection Plus",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/F004",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "Unlimited SMS/MMS to international numbers from within the country.",
+                        "id": "F005",
+                        "monthly_cost": 7.5,
+                        "name": "Unlimited International Texting",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires a Tablet.",
+                        "description": "Designated cloud GPU services for AI Compatible Apps",
+                        "id": "F006",
+                        "monthly_cost": 4.99,
+                        "name": "Cloud service for AI Video Editing Tools",
+                        "type": "FEATURE_ADDON"
+                      }
+                    ]
+                  },
+                  "current_date": "2026-09-22[America/Los_Angeles]",
+                  "plans": {
+                    "plans_list": [
+                      {
+                        "description": "Unlimited talk and text within the country. No data included.",
+                        "id": "P001",
+                        "monthly_cost": 15,
+                        "name": "Basic Talk & Text",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P001",
+                        "type": "PLAN"
+                      },
+                      {
+                        "data_allowance": "5GB",
+                        "description": "Includes 5GB of high-speed data, unlimited talk & text.",
+                        "id": "P002",
+                        "monthly_cost": 25.5,
+                        "name": "Starter Data Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P002",
+                        "type": "PLAN"
+                      },
+                      {
+                        "data_allowance": "Unlimited",
+                        "description": "Unlimited high-speed data, talk & text. Fair usage policy applies.",
+                        "id": "P003",
+                        "monthly_cost": 50,
+                        "name": "Unlimited Data Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P003",
+                        "type": "PLAN"
+                      },
+                      {
+                        "compatibility_notes": "Can add up to 3 additional lines.",
+                        "data_allowance": "10GB Shared",
+                        "description": "10GB shared data for up to 4 lines, unlimited talk & text.",
+                        "id": "P004",
+                        "monthly_cost": 75,
+                        "name": "Family Share Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P004",
+                        "type": "PLAN"
+                      },
+                      {
+                        "compatibility_notes": "Not for smartphone voice/text services.",
+                        "data_allowance": "20GB",
+                        "description": "20GB data-only plan for tablets and mobile hotspots.",
+                        "id": "P005",
+                        "monthly_cost": 30,
+                        "name": "Data Only Plan (Tablet)",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P005",
+                        "type": "PLAN"
+                      }
+                    ]
+                  },
+                  "_session": {
+                    "modality": "VOICE",
+                    "channel": "GOOGLE_TELEPHONY_PLATFORM"
+                  },
+                  "testing123": {
+                    "feature_list": [
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "100 minutes to select international destinations.",
+                        "id": "F001",
+                        "monthly_cost": 10,
+                        "name": "International Calling Pack",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/F001",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires Starter Data Plan or Unlimited Data Plan.",
+                        "data_allowance": "5GB for Hotspot",
+                        "description": "Adds 5GB of data for mobile hotspot usage.",
+                        "id": "F002",
+                        "monthly_cost": 12,
+                        "name": "Mobile Hotspot Add-on (5GB)",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "Visual voicemail and extended storage.",
+                        "id": "F003",
+                        "monthly_cost": 5,
+                        "name": "Premium Voicemail",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires active plan and eligible device.",
+                        "description": "Covers accidental damage and extended warranty for one device.",
+                        "id": "F004",
+                        "monthly_cost": 11.99,
+                        "name": "Device Protection Plus",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/F004",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires any active phone plan.",
+                        "description": "Unlimited SMS/MMS to international numbers.",
+                        "id": "F005",
+                        "monthly_cost": 7.5,
+                        "name": "Unlimited International Texting",
+                        "type": "FEATURE_ADDON"
+                      },
+                      {
+                        "compatibility_notes": "Requires a Tablet.",
+                        "description": "Designated cloud GPU services for AI Compatible Apps",
+                        "id": "F006",
+                        "monthly_cost": 4.99,
+                        "name": "Cloud service for AI Video Editing Tools",
+                        "type": "FEATURE_ADDON"
+                      }
+                    ]
+                  },
+                  "accounts": {
+                    "accountDetails": [
+                      {
+                        "accountId": "ACCT-41892",
+                        "billingAddress": {
+                          "city": "Meadowbrook",
+                          "country": "US",
+                          "recipientName": "Ms. Isabella Maina",
+                          "state": "TX",
+                          "streetAddressLine1": "1701 Willow Creek Drive",
+                          "streetAddressLine2": "Apartment 3B",
+                          "zipCode": "78052"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "Isabella.Maina@cymbal.com",
+                        "contactPhone": "(704) 319-8490",
+                        "customerName": "Isabella Maina",
+                        "devices": [
+                          {
+                            "deviceId": "358791098765432",
+                            "deviceName": "Apple iPhone 15 Pro",
+                            "lineNumber": "(213) 490-8477",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 12,
+                            "serviceId": "svc-isa-main-001",
+                            "upgradeEligibilityDate": "2025-03-15"
+                          },
+                          {
+                            "deviceId": "867530912345678",
+                            "deviceName": "Samsung Galaxy S24 Ultra",
+                            "lineNumber": "(347) 567-9092",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "serviceId": null,
+                            "upgradeEligibilityDate": null
+                          },
+                          {
+                            "deviceId": "123456789012345",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(404) 609-1288",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 3,
+                            "serviceId": "svc-partner-basic-003",
+                            "upgradeEligibilityDate": "2024-11-01"
+                          },
+                          {
+                            "deviceId": "998877665544332",
+                            "deviceName": "Apple iPad Air (Cellular)",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 18,
+                            "serviceId": "svc-isa-tablet-002",
+                            "upgradeEligibilityDate": "2025-08-20"
+                          },
+                          {
+                            "deviceId": "776655443322110",
+                            "deviceName": "SunnyMobile Hotspot Z1",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "serviceId": null,
+                            "upgradeEligibilityDate": null
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Evergreen Heights",
+                          "country": "US",
+                          "recipientName": "Isabella Maina",
+                          "state": "CO",
+                          "streetAddressLine1": "88 Orchard View Lane",
+                          "streetAddressLine2": "Unit A",
+                          "zipCode": "80035"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              },
+                              {
+                                "featureId": "F001",
+                                "featureName": "International Calling Pack",
+                                "monthlyCost": 10
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-isa-main-001"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-isa-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              }
+                            ],
+                            "dataAllowance": "None",
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-partner-basic-003"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-95061",
+                        "billingAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Mr. Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "robert.wilson@demo.net",
+                        "contactPhone": "1-226-781-9045",
+                        "customerName": "Robert Wilson",
+                        "devices": [
+                          {
+                            "deviceId": "654321098765432",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(226) 720-1198",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 6,
+                            "upgradeEligibilityDate": "2025-10-01"
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-robert-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              },
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "10GB Shared",
+                            "monthlyCost": 75,
+                            "planId": "P004",
+                            "planName": "Family Share Plan",
+                            "serviceId": "svc-robert-voice-004"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-63870",
+                        "billingAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Ms. Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "maria.garcia@work.org",
+                        "contactPhone": "778-403-1122",
+                        "customerName": "Maria Garcia",
+                        "devices": [
+                          {
+                            "deviceId": "789012345678901",
+                            "deviceName": "Samsung Galaxy S24",
+                            "lineNumber": "(604) 932-5883",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 4,
+                            "upgradeEligibilityDate": "2024-12-15"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-maria-main-005"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-28675",
+                        "billingAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "Mr. David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "streetAddressLine2": null,
+                          "zipCode": "H3G 2M1"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "david.smith@home.com",
+                        "contactPhone": "(514) 833-2010",
+                        "customerName": "David Smith",
+                        "devices": [
+                          {
+                            "deviceId": "112233445566778",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(514) 202-3344",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "upgradeEligibilityDate": null
+                          },
+                          {
+                            "deviceId": "223344556677889",
+                            "deviceName": "Samsung Galaxy Tab",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "upgradeEligibilityDate": null
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": false,
+                        "serviceAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "streetAddressLine2": null,
+                          "zipCode": "H3G 2M1"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": null,
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-david-mobile-006"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-david-tablet-007"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-12063",
+                        "billingAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Mr. Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "alex.c@corp.biz",
+                        "contactPhone": "(415) 607-4400",
+                        "customerName": "Alex Chen",
+                        "devices": [
+                          {
+                            "deviceId": "567890123456789",
+                            "deviceName": "Google Pixel 9 Pro",
+                            "lineNumber": "(415) 900-2129",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 16,
+                            "upgradeEligibilityDate": "2026-01-20"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-alex-mobile-010"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-77916",
+                        "billingAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Ms. Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "streetAddressLine2": null,
+                          "zipCode": "T2H 2G9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "linda.b@sample.ca",
+                        "contactPhone": "(587) 912-3001",
+                        "customerName": "Linda Brown",
+                        "devices": [
+                          {
+                            "deviceId": "678901234567890",
+                            "deviceName": "Apple iPhone SE",
+                            "lineNumber": "(403) 619-0798",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "upgradeEligibilityDate": null
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "streetAddressLine2": null,
+                          "zipCode": "T2H 2G9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              },
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-linda-main-011"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-22588",
+                        "billingAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Mr. Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "streetAddressLine2": null,
+                          "zipCode": "K1A 0A9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "thomas.scott@tech.biz",
+                        "contactPhone": "613-161-2129",
+                        "customerName": "Thomas Scott",
+                        "devices": [
+                          {
+                            "deviceId": "776655443322111",
+                            "deviceName": "Samsung Galaxy A54",
+                            "lineNumber": "(613) 901-6494",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "upgradeEligibilityDate": "2025-02-28"
+                          },
+                          {
+                            "deviceId": "887766554433221",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(613) 505-1392",
+                            "paymentPlanActive": false,
+                            "paymentPlanRemainingMonths": null,
+                            "upgradeEligibilityDate": null
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "streetAddressLine2": null,
+                          "zipCode": "K1A 0A9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              },
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-thomas-main-012"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": null,
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-thomas-line2-013"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:02.750Z"
+          },
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "Hello."
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:02.752Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "Hello! I'm the Sunday Mobile Assistant. I can help with your account. To get started, could you please provide your phone number or account ID?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:03.455Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:29:53.949049Z",
+          "endTime": "2026-09-22T13:30:06.406243Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-1.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-1.wav",
+            "[debug] input audio snr (db)": 58.73148727416992,
+            "full session audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/full-session.wav",
+            "[debug] input noise floor (dbfs)": -86.0765380859375,
+            "perceived latency (ms)": 783,
+            "[debug] speech end processing delay (ms)": 261,
+            "[debug] agent start latency (ms)": 344,
+            "[debug] first emitted audio time": "2026-09-22T13:30:03.456793Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 4,
+            "input types": [
+              "audio"
+            ],
+            "connection index": 1
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:29:59.722364Z",
+              "endTime": "2026-09-22T13:30:02.668143Z",
+              "attributes": {
+                "start of speech offset (ms)": 4000,
+                "end of speech offset (ms)": 6880
+              },
+              "duration": "2.945779s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:02.757116Z",
+              "endTime": "2026-09-22T13:30:06.267137Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 695,
+                "[debug] prefill queue wait time (ms)": 0,
+                "[debug] prefill time (ms)": 119,
+                "[debug] decode queue time (ms)": 33,
+                "[debug] decode time to first token (ms)": 85,
+                "time to first audio (ms)": 695,
+                "[debug] decode time to first audio (ms)": 203,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 8089,
+                "output token count": 210,
+                "thought token count": 0,
+                "audio duration (ms)": 8360
+              },
+              "duration": "3.510021s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:06.272236Z",
+              "endTime": "2026-09-22T13:30:06.272406Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000170s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:06.272250Z",
+              "endTime": "2026-09-22T13:30:06.272445Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000195s"
+            }
+          ],
+          "duration": "12.457194s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "My account ID is ACCT12063."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "Ah, thank you. For security, can you",
+      "turnIndex": 2
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " please confirm the full name on the account?",
+      "turnIndex": 2
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 2,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "My account ID is ACCT12063."
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:19.977Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolCall": {
+                  "id": "adk-fc658564-c5be-42b5-8e9b-489a8448f377",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/96db1804-9be9-47bb-a298-924a0a10abfd",
+                  "args": {
+                    "phone_number_or_account_id": "ACCT-12063"
+                  },
+                  "displayName": "get_customer_account_details"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:20.816Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "updatedVariables": {
+                  "accounts": {
+                    "accountDetails": [
+                      {
+                        "accountId": "ACCT-41892",
+                        "billingAddress": {
+                          "city": "Meadowbrook",
+                          "country": "US",
+                          "recipientName": "Ms. Isabella Maina",
+                          "state": "TX",
+                          "streetAddressLine1": "1701 Willow Creek Drive",
+                          "streetAddressLine2": "Apartment 3B",
+                          "zipCode": "78052"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "Isabella.Maina@cymbal.com",
+                        "contactPhone": "(704) 319-8490",
+                        "customerName": "Isabella Maina",
+                        "devices": [
+                          {
+                            "deviceId": "358791098765432",
+                            "deviceName": "Apple iPhone 15 Pro",
+                            "lineNumber": "(213) 490-8477",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 12,
+                            "serviceId": "svc-isa-main-001",
+                            "upgradeEligibilityDate": "2025-03-15"
+                          },
+                          {
+                            "deviceId": "867530912345678",
+                            "deviceName": "Samsung Galaxy S24 Ultra",
+                            "lineNumber": "(347) 567-9092",
+                            "paymentPlanActive": false
+                          },
+                          {
+                            "deviceId": "123456789012345",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(404) 609-1288",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 3,
+                            "serviceId": "svc-partner-basic-003",
+                            "upgradeEligibilityDate": "2024-11-01"
+                          },
+                          {
+                            "deviceId": "998877665544332",
+                            "deviceName": "Apple iPad Air (Cellular)",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 18,
+                            "serviceId": "svc-isa-tablet-002",
+                            "upgradeEligibilityDate": "2025-08-20"
+                          },
+                          {
+                            "deviceId": "776655443322110",
+                            "deviceName": "SunnyMobile Hotspot Z1",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Evergreen Heights",
+                          "country": "US",
+                          "recipientName": "Isabella Maina",
+                          "state": "CO",
+                          "streetAddressLine1": "88 Orchard View Lane",
+                          "streetAddressLine2": "Unit A",
+                          "zipCode": "80035"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              },
+                              {
+                                "featureId": "F001",
+                                "featureName": "International Calling Pack",
+                                "monthlyCost": 10
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-isa-main-001"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-isa-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              }
+                            ],
+                            "dataAllowance": "None",
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-partner-basic-003"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-95061",
+                        "billingAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Mr. Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "robert.wilson@demo.net",
+                        "contactPhone": "1-226-781-9045",
+                        "customerName": "Robert Wilson",
+                        "devices": [
+                          {
+                            "deviceId": "654321098765432",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(226) 720-1198",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 6,
+                            "upgradeEligibilityDate": "2025-10-01"
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-robert-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              },
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "10GB Shared",
+                            "monthlyCost": 75,
+                            "planId": "P004",
+                            "planName": "Family Share Plan",
+                            "serviceId": "svc-robert-voice-004"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-63870",
+                        "billingAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Ms. Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "maria.garcia@work.org",
+                        "contactPhone": "778-403-1122",
+                        "customerName": "Maria Garcia",
+                        "devices": [
+                          {
+                            "deviceId": "789012345678901",
+                            "deviceName": "Samsung Galaxy S24",
+                            "lineNumber": "(604) 932-5883",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 4,
+                            "upgradeEligibilityDate": "2024-12-15"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-maria-main-005"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-28675",
+                        "billingAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "Mr. David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "zipCode": "H3G 2M1"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "david.smith@home.com",
+                        "contactPhone": "(514) 833-2010",
+                        "customerName": "David Smith",
+                        "devices": [
+                          {
+                            "deviceId": "112233445566778",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(514) 202-3344",
+                            "paymentPlanActive": false
+                          },
+                          {
+                            "deviceId": "223344556677889",
+                            "deviceName": "Samsung Galaxy Tab",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": false,
+                        "serviceAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "zipCode": "H3G 2M1"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-david-mobile-006"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-david-tablet-007"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-12063",
+                        "billingAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Mr. Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "alex.c@corp.biz",
+                        "contactPhone": "(415) 607-4400",
+                        "customerName": "Alex Chen",
+                        "devices": [
+                          {
+                            "deviceId": "567890123456789",
+                            "deviceName": "Google Pixel 9 Pro",
+                            "lineNumber": "(415) 900-2129",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 16,
+                            "upgradeEligibilityDate": "2026-01-20"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-alex-mobile-010"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-77916",
+                        "billingAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Ms. Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "zipCode": "T2H 2G9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "linda.b@sample.ca",
+                        "contactPhone": "(587) 912-3001",
+                        "customerName": "Linda Brown",
+                        "devices": [
+                          {
+                            "deviceId": "678901234567890",
+                            "deviceName": "Apple iPhone SE",
+                            "lineNumber": "(403) 619-0798",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "zipCode": "T2H 2G9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              },
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-linda-main-011"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-22588",
+                        "billingAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Mr. Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "zipCode": "K1A 0A9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "thomas.scott@tech.biz",
+                        "contactPhone": "613-161-2129",
+                        "customerName": "Thomas Scott",
+                        "devices": [
+                          {
+                            "deviceId": "776655443322111",
+                            "deviceName": "Samsung Galaxy A54",
+                            "lineNumber": "(613) 901-6494",
+                            "paymentPlanActive": false,
+                            "upgradeEligibilityDate": "2025-02-28"
+                          },
+                          {
+                            "deviceId": "887766554433221",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(613) 505-1392",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "zipCode": "K1A 0A9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              },
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-thomas-main-012"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-thomas-line2-013"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:20.857Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolResponse": {
+                  "id": "adk-fc658564-c5be-42b5-8e9b-489a8448f377",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/96db1804-9be9-47bb-a298-924a0a10abfd",
+                  "response": {
+                    "result": {
+                      "accountId": "ACCT-12063",
+                      "billingAddress": {
+                        "city": "San Francisco",
+                        "country": "US",
+                        "recipientName": "Mr. Alex Chen",
+                        "state": "CA",
+                        "streetAddressLine1": "500 Corporate Dr",
+                        "streetAddressLine2": "Floor 12",
+                        "zipCode": "94105"
+                      },
+                      "communicationPreferences": {
+                        "emailOptIn": true,
+                        "smsOptIn": false
+                      },
+                      "contactEmail": "alex.c@corp.biz",
+                      "contactPhone": "(415) 607-4400",
+                      "customerName": "Alex Chen",
+                      "devices": [
+                        {
+                          "deviceId": "567890123456789",
+                          "deviceName": "Google Pixel 9 Pro",
+                          "lineNumber": "(415) 900-2129",
+                          "paymentPlanActive": true,
+                          "paymentPlanRemainingMonths": 16,
+                          "upgradeEligibilityDate": "2026-01-20"
+                        }
+                      ],
+                      "isVerified": true,
+                      "securityPinSet": true,
+                      "serviceAddress": {
+                        "city": "San Francisco",
+                        "country": "US",
+                        "recipientName": "Alex Chen",
+                        "state": "CA",
+                        "streetAddressLine1": "500 Corporate Dr",
+                        "streetAddressLine2": "Floor 12",
+                        "zipCode": "94105"
+                      },
+                      "services": [
+                        {
+                          "activeFeatures": [
+                            {
+                              "featureId": "F002",
+                              "featureName": "Mobile Hotspot Add-on (5GB)",
+                              "monthlyCost": 12
+                            }
+                          ],
+                          "dataAllowance": "Unlimited",
+                          "monthlyCost": 50,
+                          "planId": "P003",
+                          "planName": "Unlimited Data Plan",
+                          "serviceId": "svc-alex-mobile-010"
+                        }
+                      ]
+                    }
+                  },
+                  "displayName": "get_customer_account_details"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:20.857Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "Ah, thank you. For security, can you please confirm the full name on the account?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:21.621Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:30:11.816793Z",
+          "endTime": "2026-09-22T13:30:23.689193Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-2.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-2.wav",
+            "[debug] input audio snr (db)": 50.335105895996094,
+            "[debug] input noise floor (dbfs)": -75.71884155273438,
+            "perceived latency (ms)": 1684,
+            "[debug] speech end processing delay (ms)": 370,
+            "[debug] agent start latency (ms)": 413,
+            "[debug] first emitted audio time": "2026-09-22T13:30:21.622344Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 4,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:30:13.171733Z",
+              "endTime": "2026-09-22T13:30:19.933431Z",
+              "attributes": {
+                "start of speech offset (ms)": 17440,
+                "end of speech offset (ms)": 24080
+              },
+              "duration": "6.761698s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:19.980972Z",
+              "endTime": "2026-09-22T13:30:20.295941Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Prompt Guardrail 1769546843909",
+                "type": "LLM_PROMPT_SECURITY",
+                "triggered": false,
+                "model": "gemini-3.5-flash-lite"
+              },
+              "duration": "0.314969s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:19.983444Z",
+              "endTime": "2026-09-22T13:30:20.811025Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 820,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 165,
+                "[debug] decode queue time (ms)": 44,
+                "[debug] decode time to first token (ms)": 97,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 8535,
+                "output token count": 32,
+                "thought token count": 0
+              },
+              "duration": "0.827581s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:20.814965Z",
+              "endTime": "2026-09-22T13:30:20.815127Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000162s"
+            },
+            {
+              "name": "Tool",
+              "startTime": "2026-09-22T13:30:20.816969Z",
+              "endTime": "2026-09-22T13:30:20.856597Z",
+              "attributes": {
+                "[debug] detailed latency": {
+                  "sandbox init latency (ms)": 7,
+                  "total code execution latency (ms)": 19,
+                  "waiting for external calls (ms)": 0
+                },
+                "agent": "account management agent",
+                "tool call id": "adk-fc658564-c5be-42b5-8e9b-489a8448f377",
+                "name": "get_customer_account_details",
+                "type": "PythonFunctionTool",
+                "args": {
+                  "phone_number_or_account_id": "ACCT-12063"
+                },
+                "response": {
+                  "result": {
+                    "accountId": "ACCT-12063",
+                    "billingAddress": {
+                      "city": "San Francisco",
+                      "country": "US",
+                      "recipientName": "Mr. Alex Chen",
+                      "state": "CA",
+                      "streetAddressLine1": "500 Corporate Dr",
+                      "streetAddressLine2": "Floor 12",
+                      "zipCode": "94105"
+                    },
+                    "communicationPreferences": {
+                      "emailOptIn": true,
+                      "smsOptIn": false
+                    },
+                    "contactEmail": "alex.c@corp.biz",
+                    "contactPhone": "(415) 607-4400",
+                    "customerName": "Alex Chen",
+                    "devices": [
+                      {
+                        "deviceId": "567890123456789",
+                        "deviceName": "Google Pixel 9 Pro",
+                        "lineNumber": "(415) 900-2129",
+                        "paymentPlanActive": true,
+                        "paymentPlanRemainingMonths": 16,
+                        "upgradeEligibilityDate": "2026-01-20"
+                      }
+                    ],
+                    "isVerified": true,
+                    "securityPinSet": true,
+                    "serviceAddress": {
+                      "city": "San Francisco",
+                      "country": "US",
+                      "recipientName": "Alex Chen",
+                      "state": "CA",
+                      "streetAddressLine1": "500 Corporate Dr",
+                      "streetAddressLine2": "Floor 12",
+                      "zipCode": "94105"
+                    },
+                    "services": [
+                      {
+                        "activeFeatures": [
+                          {
+                            "featureId": "F002",
+                            "featureName": "Mobile Hotspot Add-on (5GB)",
+                            "monthlyCost": 12
+                          }
+                        ],
+                        "dataAllowance": "Unlimited",
+                        "monthlyCost": 50,
+                        "planId": "P003",
+                        "planName": "Unlimited Data Plan",
+                        "serviceId": "svc-alex-mobile-010"
+                      }
+                    ]
+                  }
+                }
+              },
+              "duration": "0.039628s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:20.864410Z",
+              "endTime": "2026-09-22T13:30:23.485765Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 754,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 157,
+                "[debug] decode queue time (ms)": 47,
+                "[debug] decode time to first token (ms)": 101,
+                "time to first audio (ms)": 754,
+                "[debug] decode time to first audio (ms)": 201,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 8964,
+                "output token count": 138,
+                "thought token count": 0,
+                "audio duration (ms)": 5480
+              },
+              "duration": "2.621355s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:23.489713Z",
+              "endTime": "2026-09-22T13:30:23.489827Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000114s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:23.490025Z",
+              "endTime": "2026-09-22T13:30:23.490171Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000146s"
+            }
+          ],
+          "duration": "11.872400s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "Alex Chen"
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "Great, thanks. How can I help you today",
+      "turnIndex": 3
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "?",
+      "turnIndex": 3
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 3,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "Alex Chen"
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:30.247Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "Great, thanks. How can I help you today?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:30.957Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:30:27.102344Z",
+          "endTime": "2026-09-22T13:30:32.158533Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-3.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-3.wav",
+            "[debug] input audio snr (db)": 50.11355209350586,
+            "[debug] input noise floor (dbfs)": -74.60721588134766,
+            "perceived latency (ms)": 778,
+            "[debug] speech end processing delay (ms)": 265,
+            "[debug] agent start latency (ms)": 336,
+            "[debug] first emitted audio time": "2026-09-22T13:30:30.958627Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 4,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:30:28.637351Z",
+              "endTime": "2026-09-22T13:30:30.175764Z",
+              "attributes": {
+                "start of speech offset (ms)": 32920,
+                "end of speech offset (ms)": 34400
+              },
+              "duration": "1.538413s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:30.255481Z",
+              "endTime": "2026-09-22T13:30:32.012205Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 699,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 113,
+                "[debug] decode queue time (ms)": 45,
+                "[debug] decode time to first token (ms)": 96,
+                "time to first audio (ms)": 699,
+                "[debug] decode time to first audio (ms)": 200,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 9182,
+                "output token count": 73,
+                "thought token count": 0,
+                "audio duration (ms)": 2880
+              },
+              "duration": "1.756724s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:32.015367Z",
+              "endTime": "2026-09-22T13:30:32.015527Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000160s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:32.015408Z",
+              "endTime": "2026-09-22T13:30:32.015579Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000171s"
+            }
+          ],
+          "duration": "5.056189s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "I want to make changes to my data plan."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "Well, I can certainly help with that. We",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " have a few options available: a Starter Data Plan",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " with 5GB of data for 25",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " 50 a month, or if you need",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " more data, there's a Family Share Plan",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " with 10GB of shared data for ",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "75 a month. Both include unlimited talk and",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " text. Do either of those sound like they'",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "d work for you?",
+      "turnIndex": 4
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 4,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "I want to make changes to my data plan."
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:38.063Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolCall": {
+                  "id": "adk-1005688f-b53a-4b7a-8289-af67fc70293a",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/3e9982e2-c8af-4c79-bcaf-12cf2914da74",
+                  "args": {},
+                  "displayName": "query_available_plans"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:38.838Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolResponse": {
+                  "id": "adk-1005688f-b53a-4b7a-8289-af67fc70293a",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/3e9982e2-c8af-4c79-bcaf-12cf2914da74",
+                  "response": {
+                    "result": [
+                      {
+                        "description": "Unlimited talk and text within the country. No data included.",
+                        "id": "P001",
+                        "monthly_cost": 15,
+                        "name": "Basic Talk & Text",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P001",
+                        "type": "PLAN"
+                      },
+                      {
+                        "data_allowance": "5GB",
+                        "description": "Includes 5GB of high-speed data, unlimited talk & text.",
+                        "id": "P002",
+                        "monthly_cost": 25.5,
+                        "name": "Starter Data Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P002",
+                        "type": "PLAN"
+                      },
+                      {
+                        "data_allowance": "Unlimited",
+                        "description": "Unlimited high-speed data, talk & text. Fair usage policy applies.",
+                        "id": "P003",
+                        "monthly_cost": 50,
+                        "name": "Unlimited Data Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P003",
+                        "type": "PLAN"
+                      },
+                      {
+                        "compatibility_notes": "Can add up to 3 additional lines.",
+                        "data_allowance": "10GB Shared",
+                        "description": "10GB shared data for up to 4 lines, unlimited talk & text.",
+                        "id": "P004",
+                        "monthly_cost": 75,
+                        "name": "Family Share Plan",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P004",
+                        "type": "PLAN"
+                      },
+                      {
+                        "compatibility_notes": "Not for smartphone voice/text services.",
+                        "data_allowance": "20GB",
+                        "description": "20GB data-only plan for tablets and mobile hotspots.",
+                        "id": "P005",
+                        "monthly_cost": 30,
+                        "name": "Data Only Plan (Tablet)",
+                        "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P005",
+                        "type": "PLAN"
+                      }
+                    ]
+                  },
+                  "displayName": "query_available_plans"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:38.867Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "Well, I can certainly help with that. We have a few options available: a Starter Data Plan with 5GB of data for 25 50 a month, or if you need more data, there's a Family Share Plan with 10GB of shared data for 75 a month. Both include unlimited talk and text. Do either of those sound like they'd work for you?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:30:39.898Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:30:33.838627Z",
+          "endTime": "2026-09-22T13:30:47.198682Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-4.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-4.wav",
+            "[debug] input audio snr (db)": 46.06550979614258,
+            "[debug] input noise floor (dbfs)": -73.69175720214844,
+            "perceived latency (ms)": 1875,
+            "[debug] speech end processing delay (ms)": 274,
+            "[debug] agent start latency (ms)": 318,
+            "[debug] first emitted audio time": "2026-09-22T13:30:39.900092Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 6,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:30:35.337053Z",
+              "endTime": "2026-09-22T13:30:38.019758Z",
+              "attributes": {
+                "start of speech offset (ms)": 39680,
+                "end of speech offset (ms)": 42240
+              },
+              "duration": "2.682705s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:38.068675Z",
+              "endTime": "2026-09-22T13:30:38.506403Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Prompt Guardrail 1769546843909",
+                "type": "LLM_PROMPT_SECURITY",
+                "triggered": false,
+                "model": "gemini-3.5-flash-lite"
+              },
+              "duration": "0.437728s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:38.071980Z",
+              "endTime": "2026-09-22T13:30:38.832428Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 759,
+                "[debug] prefill queue wait time (ms)": 120,
+                "[debug] prefill time (ms)": 213,
+                "[debug] decode queue time (ms)": 42,
+                "[debug] decode time to first token (ms)": 94,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 9362,
+                "output token count": 10,
+                "thought token count": 0
+              },
+              "duration": "0.760448s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:38.836906Z",
+              "endTime": "2026-09-22T13:30:38.837179Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000273s"
+            },
+            {
+              "name": "Tool",
+              "startTime": "2026-09-22T13:30:38.839388Z",
+              "endTime": "2026-09-22T13:30:38.867016Z",
+              "attributes": {
+                "[debug] detailed latency": {
+                  "sandbox init latency (ms)": 0,
+                  "total code execution latency (ms)": 10,
+                  "waiting for external calls (ms)": 0
+                },
+                "agent": "account management agent",
+                "tool call id": "adk-1005688f-b53a-4b7a-8289-af67fc70293a",
+                "name": "query_available_plans",
+                "type": "PythonFunctionTool",
+                "args": {},
+                "response": {
+                  "result": [
+                    {
+                      "description": "Unlimited talk and text within the country. No data included.",
+                      "id": "P001",
+                      "monthly_cost": 15,
+                      "name": "Basic Talk & Text",
+                      "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P001",
+                      "type": "PLAN"
+                    },
+                    {
+                      "data_allowance": "5GB",
+                      "description": "Includes 5GB of high-speed data, unlimited talk & text.",
+                      "id": "P002",
+                      "monthly_cost": 25.5,
+                      "name": "Starter Data Plan",
+                      "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P002",
+                      "type": "PLAN"
+                    },
+                    {
+                      "data_allowance": "Unlimited",
+                      "description": "Unlimited high-speed data, talk & text. Fair usage policy applies.",
+                      "id": "P003",
+                      "monthly_cost": 50,
+                      "name": "Unlimited Data Plan",
+                      "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P003",
+                      "type": "PLAN"
+                    },
+                    {
+                      "compatibility_notes": "Can add up to 3 additional lines.",
+                      "data_allowance": "10GB Shared",
+                      "description": "10GB shared data for up to 4 lines, unlimited talk & text.",
+                      "id": "P004",
+                      "monthly_cost": 75,
+                      "name": "Family Share Plan",
+                      "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P004",
+                      "type": "PLAN"
+                    },
+                    {
+                      "compatibility_notes": "Not for smartphone voice/text services.",
+                      "data_allowance": "20GB",
+                      "description": "20GB data-only plan for tablets and mobile hotspots.",
+                      "id": "P005",
+                      "monthly_cost": 30,
+                      "name": "Data Only Plan (Tablet)",
+                      "terms_and_conditions_url": "https://api.sundaymobile.com/terms/P005",
+                      "type": "PLAN"
+                    }
+                  ]
+                }
+              },
+              "duration": "0.027628s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:30:38.878889Z",
+              "endTime": "2026-09-22T13:30:47.037572Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 1016,
+                "[debug] prefill queue wait time (ms)": 230,
+                "[debug] prefill time (ms)": 199,
+                "[debug] decode queue time (ms)": 37,
+                "[debug] decode time to first token (ms)": 89,
+                "time to first audio (ms)": 1016,
+                "[debug] decode time to first audio (ms)": 202,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 9841,
+                "output token count": 535,
+                "thought token count": 0,
+                "audio duration (ms)": 21360
+              },
+              "duration": "8.158683s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:47.041500Z",
+              "endTime": "2026-09-22T13:30:47.041633Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000133s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:30:47.041512Z",
+              "endTime": "2026-09-22T13:30:47.041763Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000251s"
+            }
+          ],
+          "duration": "13.360055s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "Yeah, I will go with the family share plan."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "I can make that change for you. Just to",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " confirm, you'd like to switch to the",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " Family Share Plan with 10GB of shared",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " data for 75 a month, and this",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " will start on your next billing cycle. Shall I",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " go ahead?",
+      "turnIndex": 5
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 5,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "Yeah, I will go with the family share plan."
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:04.878Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "I can make that change for you. Just to confirm, you'd like to switch to the Family Share Plan with 10GB of shared data for 75 a month, and this will start on your next billing cycle. Shall I go ahead?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:05.642Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:31:01.260092Z",
+          "endTime": "2026-09-22T13:31:10.021852Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-5.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-5.wav",
+            "[debug] input audio snr (db)": 45.447532653808594,
+            "[debug] input noise floor (dbfs)": -72.88887023925781,
+            "perceived latency (ms)": 879,
+            "[debug] speech end processing delay (ms)": 261,
+            "[debug] agent start latency (ms)": 378,
+            "[debug] first emitted audio time": "2026-09-22T13:31:05.643649Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 4,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:31:02.090290Z",
+              "endTime": "2026-09-22T13:31:04.760408Z",
+              "attributes": {
+                "start of speech offset (ms)": 66440,
+                "end of speech offset (ms)": 69040
+              },
+              "duration": "2.670118s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:04.890263Z",
+              "endTime": "2026-09-22T13:31:05.403948Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Prompt Guardrail 1769546843909",
+                "type": "LLM_PROMPT_SECURITY",
+                "triggered": false,
+                "model": "gemini-3.5-flash-lite"
+              },
+              "duration": "0.513685s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:31:04.898416Z",
+              "endTime": "2026-09-22T13:31:09.867050Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 741,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 130,
+                "[debug] decode queue time (ms)": 36,
+                "[debug] decode time to first token (ms)": 90,
+                "time to first audio (ms)": 741,
+                "[debug] decode time to first audio (ms)": 207,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 10573,
+                "output token count": 311,
+                "thought token count": 0,
+                "audio duration (ms)": 12400
+              },
+              "duration": "4.968634s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:09.870440Z",
+              "endTime": "2026-09-22T13:31:09.870584Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000144s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:09.870508Z",
+              "endTime": "2026-09-22T13:31:09.870689Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000181s"
+            }
+          ],
+          "duration": "8.761760s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "Yes, please."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "All set! Your plan has been successfully updated and",
+      "turnIndex": 6
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " will be effective starting your next billing cycle. Is",
+      "turnIndex": 6
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " there anything else I can assist with today?",
+      "turnIndex": 6
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 6,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "Yes, please."
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:19.829Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolCall": {
+                  "id": "adk-8ffeec3a-9e18-4e31-b01b-b678363c33b8",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/ebafd506-0c27-42f3-97f8-96da4af260bc",
+                  "args": {
+                    "action": "CHANGE_PLAN",
+                    "itemId": "P004",
+                    "accountId": "ACCT-12063",
+                    "currentPlanId": "P003",
+                    "customerConfirmationText": "User confirmed changing from Unlimited Data Plan to Family Share Plan for $75/month."
+                  },
+                  "displayName": "modify_service_plan_or_feature"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:21.169Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "updatedVariables": {
+                  "accounts": {
+                    "accountDetails": [
+                      {
+                        "accountId": "ACCT-41892",
+                        "billingAddress": {
+                          "city": "Meadowbrook",
+                          "country": "US",
+                          "recipientName": "Ms. Isabella Maina",
+                          "state": "TX",
+                          "streetAddressLine1": "1701 Willow Creek Drive",
+                          "streetAddressLine2": "Apartment 3B",
+                          "zipCode": "78052"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "Isabella.Maina@cymbal.com",
+                        "contactPhone": "(704) 319-8490",
+                        "customerName": "Isabella Maina",
+                        "devices": [
+                          {
+                            "deviceId": "358791098765432",
+                            "deviceName": "Apple iPhone 15 Pro",
+                            "lineNumber": "(213) 490-8477",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 12,
+                            "serviceId": "svc-isa-main-001",
+                            "upgradeEligibilityDate": "2025-03-15"
+                          },
+                          {
+                            "deviceId": "867530912345678",
+                            "deviceName": "Samsung Galaxy S24 Ultra",
+                            "lineNumber": "(347) 567-9092",
+                            "paymentPlanActive": false
+                          },
+                          {
+                            "deviceId": "123456789012345",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(404) 609-1288",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 3,
+                            "serviceId": "svc-partner-basic-003",
+                            "upgradeEligibilityDate": "2024-11-01"
+                          },
+                          {
+                            "deviceId": "998877665544332",
+                            "deviceName": "Apple iPad Air (Cellular)",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 18,
+                            "serviceId": "svc-isa-tablet-002",
+                            "upgradeEligibilityDate": "2025-08-20"
+                          },
+                          {
+                            "deviceId": "776655443322110",
+                            "deviceName": "SunnyMobile Hotspot Z1",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Evergreen Heights",
+                          "country": "US",
+                          "recipientName": "Isabella Maina",
+                          "state": "CO",
+                          "streetAddressLine1": "88 Orchard View Lane",
+                          "streetAddressLine2": "Unit A",
+                          "zipCode": "80035"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              },
+                              {
+                                "featureId": "F001",
+                                "featureName": "International Calling Pack",
+                                "monthlyCost": 10
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-isa-main-001"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-isa-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              }
+                            ],
+                            "dataAllowance": "None",
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-partner-basic-003"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-95061",
+                        "billingAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Mr. Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "robert.wilson@demo.net",
+                        "contactPhone": "1-226-781-9045",
+                        "customerName": "Robert Wilson",
+                        "devices": [
+                          {
+                            "deviceId": "654321098765432",
+                            "deviceName": "Google Pixel 8",
+                            "lineNumber": "(226) 720-1198",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 6,
+                            "upgradeEligibilityDate": "2025-10-01"
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Toronto",
+                          "country": "CA",
+                          "recipientName": "Robert Wilson",
+                          "state": "ON",
+                          "streetAddressLine1": "95 King Street West",
+                          "streetAddressLine2": "Suite 400",
+                          "zipCode": "M5V 3L6"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-robert-tablet-002"
+                          },
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              },
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "10GB Shared",
+                            "monthlyCost": 75,
+                            "planId": "P004",
+                            "planName": "Family Share Plan",
+                            "serviceId": "svc-robert-voice-004"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-63870",
+                        "billingAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Ms. Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "maria.garcia@work.org",
+                        "contactPhone": "778-403-1122",
+                        "customerName": "Maria Garcia",
+                        "devices": [
+                          {
+                            "deviceId": "789012345678901",
+                            "deviceName": "Samsung Galaxy S24",
+                            "lineNumber": "(604) 932-5883",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 4,
+                            "upgradeEligibilityDate": "2024-12-15"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Vancouver",
+                          "country": "CA",
+                          "recipientName": "Maria Garcia",
+                          "state": "BC",
+                          "streetAddressLine1": "301 Pine Forest Avenue",
+                          "streetAddressLine2": "Unit 12",
+                          "zipCode": "V5R 5C8"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-maria-main-005"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-28675",
+                        "billingAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "Mr. David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "zipCode": "H3G 2M1"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "david.smith@home.com",
+                        "contactPhone": "(514) 833-2010",
+                        "customerName": "David Smith",
+                        "devices": [
+                          {
+                            "deviceId": "112233445566778",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(514) 202-3344",
+                            "paymentPlanActive": false
+                          },
+                          {
+                            "deviceId": "223344556677889",
+                            "deviceName": "Samsung Galaxy Tab",
+                            "lineNumber": "n/a",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": false,
+                        "serviceAddress": {
+                          "city": "Montreal",
+                          "country": "CA",
+                          "recipientName": "David Smith",
+                          "state": "QC",
+                          "streetAddressLine1": "456 Oak Street",
+                          "zipCode": "H3G 2M1"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [],
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-david-mobile-006"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "dataAllowance": "20GB",
+                            "monthlyCost": 30,
+                            "planId": "P005",
+                            "planName": "Data Only Plan (Tablet)",
+                            "serviceId": "svc-david-tablet-007"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-12063",
+                        "billingAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Mr. Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": false
+                        },
+                        "contactEmail": "alex.c@corp.biz",
+                        "contactPhone": "(415) 607-4400",
+                        "customerName": "Alex Chen",
+                        "devices": [
+                          {
+                            "deviceId": "567890123456789",
+                            "deviceName": "Google Pixel 9 Pro",
+                            "lineNumber": "(415) 900-2129",
+                            "paymentPlanActive": true,
+                            "paymentPlanRemainingMonths": 16,
+                            "upgradeEligibilityDate": "2026-01-20"
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "San Francisco",
+                          "country": "US",
+                          "recipientName": "Alex Chen",
+                          "state": "CA",
+                          "streetAddressLine1": "500 Corporate Dr",
+                          "streetAddressLine2": "Floor 12",
+                          "zipCode": "94105"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "10GB Shared",
+                            "monthlyCost": 75,
+                            "planId": "P004",
+                            "planName": "Family Share Plan",
+                            "serviceId": "svc-alex-mobile-010"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-77916",
+                        "billingAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Ms. Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "zipCode": "T2H 2G9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": false,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "linda.b@sample.ca",
+                        "contactPhone": "(587) 912-3001",
+                        "customerName": "Linda Brown",
+                        "devices": [
+                          {
+                            "deviceId": "678901234567890",
+                            "deviceName": "Apple iPhone SE",
+                            "lineNumber": "(403) 619-0798",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": false,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Calgary",
+                          "country": "CA",
+                          "recipientName": "Linda Brown",
+                          "state": "AB",
+                          "streetAddressLine1": "15 Maple Leaf Way",
+                          "zipCode": "T2H 2G9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F004",
+                                "featureName": "Device Protection Plus",
+                                "monthlyCost": 11.99
+                              },
+                              {
+                                "featureId": "F003",
+                                "featureName": "Premium Voicemail",
+                                "monthlyCost": 5
+                              }
+                            ],
+                            "dataAllowance": "5GB",
+                            "monthlyCost": 25.5,
+                            "planId": "P002",
+                            "planName": "Starter Data Plan",
+                            "serviceId": "svc-linda-main-011"
+                          }
+                        ]
+                      },
+                      {
+                        "accountId": "ACCT-22588",
+                        "billingAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Mr. Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "zipCode": "K1A 0A9"
+                        },
+                        "communicationPreferences": {
+                          "emailOptIn": true,
+                          "smsOptIn": true
+                        },
+                        "contactEmail": "thomas.scott@tech.biz",
+                        "contactPhone": "613-161-2129",
+                        "customerName": "Thomas Scott",
+                        "devices": [
+                          {
+                            "deviceId": "776655443322111",
+                            "deviceName": "Samsung Galaxy A54",
+                            "lineNumber": "(613) 901-6494",
+                            "paymentPlanActive": false,
+                            "upgradeEligibilityDate": "2025-02-28"
+                          },
+                          {
+                            "deviceId": "887766554433221",
+                            "deviceName": "Basic Feature Phone",
+                            "lineNumber": "(613) 505-1392",
+                            "paymentPlanActive": false
+                          }
+                        ],
+                        "isVerified": true,
+                        "securityPinSet": true,
+                        "serviceAddress": {
+                          "city": "Ottawa",
+                          "country": "CA",
+                          "recipientName": "Thomas Scott",
+                          "state": "ON",
+                          "streetAddressLine1": "200 Parliament Hill Ave",
+                          "zipCode": "K1A 0A9"
+                        },
+                        "services": [
+                          {
+                            "activeFeatures": [
+                              {
+                                "featureId": "F005",
+                                "featureName": "Unlimited International Texting",
+                                "monthlyCost": 7.5
+                              },
+                              {
+                                "featureId": "F002",
+                                "featureName": "Mobile Hotspot Add-on (5GB)",
+                                "monthlyCost": 12
+                              }
+                            ],
+                            "dataAllowance": "Unlimited",
+                            "monthlyCost": 50,
+                            "planId": "P003",
+                            "planName": "Unlimited Data Plan",
+                            "serviceId": "svc-thomas-main-012"
+                          },
+                          {
+                            "activeFeatures": [],
+                            "monthlyCost": 15,
+                            "planId": "P001",
+                            "planName": "Basic Talk & Text",
+                            "serviceId": "svc-thomas-line2-013"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:21.225Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolResponse": {
+                  "id": "adk-8ffeec3a-9e18-4e31-b01b-b678363c33b8",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/ebafd506-0c27-42f3-97f8-96da4af260bc",
+                  "response": {
+                    "result": {
+                      "orderId": "ORD_CHANGE_63eb0650",
+                      "status": "Success",
+                      "message": "Plan successfully changed to Family Share Plan.",
+                      "effectiveDate": "Next Billing Cycle",
+                      "nextBillImpactEstimate": "New monthly cost: $75.00."
+                    }
+                  },
+                  "displayName": "modify_service_plan_or_feature"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:21.225Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "All set! Your plan has been successfully updated and will be effective starting your next billing cycle. Is there anything else I can assist with today?"
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:21.960Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:31:18.043649Z",
+          "endTime": "2026-09-22T13:31:24.866114Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-6.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-6.wav",
+            "[debug] input audio snr (db)": 38.90509033203125,
+            "[debug] input noise floor (dbfs)": -72.90068817138672,
+            "perceived latency (ms)": 2248,
+            "[debug] speech end processing delay (ms)": 259,
+            "[debug] agent start latency (ms)": 378,
+            "[debug] first emitted audio time": "2026-09-22T13:31:21.961940Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 3,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:31:18.730301Z",
+              "endTime": "2026-09-22T13:31:19.709708Z",
+              "attributes": {
+                "start of speech offset (ms)": 83080,
+                "end of speech offset (ms)": 83960
+              },
+              "duration": "0.979407s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:31:19.849614Z",
+              "endTime": "2026-09-22T13:31:21.164717Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 1314,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 132,
+                "[debug] decode queue time (ms)": 43,
+                "[debug] decode time to first token (ms)": 96,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 10993,
+                "output token count": 79,
+                "thought token count": 0
+              },
+              "duration": "1.315103s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:21.167871Z",
+              "endTime": "2026-09-22T13:31:21.168066Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000195s"
+            },
+            {
+              "name": "Tool",
+              "startTime": "2026-09-22T13:31:21.170134Z",
+              "endTime": "2026-09-22T13:31:21.224676Z",
+              "attributes": {
+                "[debug] detailed latency": {
+                  "sandbox init latency (ms)": 0,
+                  "total code execution latency (ms)": 30,
+                  "waiting for external calls (ms)": 0
+                },
+                "agent": "account management agent",
+                "tool call id": "adk-8ffeec3a-9e18-4e31-b01b-b678363c33b8",
+                "name": "modify_service_plan_or_feature",
+                "type": "PythonFunctionTool",
+                "args": {
+                  "action": "CHANGE_PLAN",
+                  "itemId": "P004",
+                  "accountId": "ACCT-12063",
+                  "customerConfirmationText": "User confirmed changing from Unlimited Data Plan to Family Share Plan for $75/month.",
+                  "currentPlanId": "P003"
+                },
+                "response": {
+                  "result": {
+                    "orderId": "ORD_CHANGE_63eb0650",
+                    "status": "Success",
+                    "message": "Plan successfully changed to Family Share Plan.",
+                    "effectiveDate": "Next Billing Cycle",
+                    "nextBillImpactEstimate": "New monthly cost: $75.00."
+                  }
+                }
+              },
+              "duration": "0.054542s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:31:21.243532Z",
+              "endTime": "2026-09-22T13:31:24.703294Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 715,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 114,
+                "[debug] decode queue time (ms)": 39,
+                "[debug] decode time to first token (ms)": 90,
+                "time to first audio (ms)": 715,
+                "[debug] decode time to first audio (ms)": 198,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 11152,
+                "output token count": 208,
+                "thought token count": 0,
+                "audio duration (ms)": 8280
+              },
+              "duration": "3.459762s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:24.707061Z",
+              "endTime": "2026-09-22T13:31:24.707188Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000127s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:24.707097Z",
+              "endTime": "2026-09-22T13:31:24.707270Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000173s"
+            }
+          ],
+          "duration": "6.822465s"
+        }
+      }
+    }
+  },
+  {
+    "recognitionResult": {
+      "transcript": "No, thank you."
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": "Thank you for contacting Sunday Mobile. Have a great",
+      "turnIndex": 7
+    }
+  },
+  {
+    "sessionOutput": {
+      "text": " day!",
+      "turnIndex": 7
+    }
+  },
+  {
+    "sessionOutput": {
+      "turnCompleted": true,
+      "turnIndex": 7,
+      "diagnosticInfo": {
+        "messages": [
+          {
+            "role": "user",
+            "chunks": [
+              {
+                "transcript": "No, thank you."
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:32.626Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "transcript": "Thank you for contacting Sunday Mobile. Have a great day!"
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:33.384Z"
+          },
+          {
+            "role": "account management agent",
+            "chunks": [
+              {
+                "toolCall": {
+                  "id": "adk-0fa2b346-147b-4592-9879-91389c8e3b59",
+                  "tool": "projects/vertex-agents-evals/locations/global/apps/dfa9995f-836b-48e4-a2a6-38b78367e324/tools/end_session",
+                  "args": {
+                    "params": {},
+                    "session_escalated": false,
+                    "reason": "user got their service plan updated"
+                  },
+                  "displayName": "end_session"
+                }
+              }
+            ],
+            "eventTime": "2026-09-22T13:31:34.882Z"
+          }
+        ],
+        "rootSpan": {
+          "name": "root",
+          "startTime": "2026-09-22T13:31:30.241940Z",
+          "endTime": "2026-09-22T13:31:35.056642Z",
+          "attributes": {
+            "agent audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/agent-turn-7.wav",
+            "[debug] input noise detected": false,
+            "[debug] input noise category": "CLEAN_>20dB",
+            "user audio uri": "gs://account_mgmt_a2a_recordings/vertex-agents-evals/account_mgmt_a2a/2026-09-22/cf3ad02b-dba7-47dc-be7b-7d72df999eb1/user-turn-7.wav",
+            "[debug] input audio snr (db)": 43.77671813964844,
+            "[debug] input noise floor (dbfs)": -71.573974609375,
+            "perceived latency (ms)": 872,
+            "[debug] speech end processing delay (ms)": 340,
+            "[debug] agent start latency (ms)": 456,
+            "[debug] first emitted audio time": "2026-09-22T13:31:33.385250Z",
+            "[debug] ttfa to first emitted audio latency (ms)": 3,
+            "input types": [
+              "audio"
+            ]
+          },
+          "childSpans": [
+            {
+              "name": "VAD",
+              "startTime": "2026-09-22T13:31:31.262738Z",
+              "endTime": "2026-09-22T13:31:32.509375Z",
+              "attributes": {
+                "start of speech offset (ms)": 95560,
+                "end of speech offset (ms)": 96600
+              },
+              "duration": "1.246637s"
+            },
+            {
+              "name": "LLM",
+              "startTime": "2026-09-22T13:31:32.642041Z",
+              "endTime": "2026-09-22T13:31:34.877410Z",
+              "attributes": {
+                "agent": "account management agent",
+                "time to first chunk (ms)": 740,
+                "[debug] prefill queue wait time (ms)": 1,
+                "[debug] prefill time (ms)": 114,
+                "[debug] decode queue time (ms)": 44,
+                "[debug] decode time to first token (ms)": 96,
+                "time to first audio (ms)": 740,
+                "[debug] decode time to first audio (ms)": 202,
+                "model": "gemini-3.1-flash-live",
+                "input token count": 11444,
+                "output token count": 114,
+                "thought token count": 0,
+                "audio duration (ms)": 3360
+              },
+              "duration": "2.235369s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:34.881244Z",
+              "endTime": "2026-09-22T13:31:34.881406Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Safety Guardrail 1760468549253",
+                "type": "MODEL_SAFETY",
+                "triggered": false,
+                "reason": "Model safety guardrail passed."
+              },
+              "duration": "0.000162s"
+            },
+            {
+              "name": "Guardrail",
+              "startTime": "2026-09-22T13:31:34.881272Z",
+              "endTime": "2026-09-22T13:31:34.881454Z",
+              "attributes": {
+                "agent": "account management agent",
+                "stage": "AfterModel",
+                "name": "Sensitive Word Filter",
+                "type": "SENSITIVE_WORD_FILTER",
+                "triggered": false,
+                "reason": "Agent response doesn't match any preconfigured sensitive words"
+              },
+              "duration": "0.000182s"
+            },
+            {
+              "name": "Tool",
+              "startTime": "2026-09-22T13:31:34.883225Z",
+              "endTime": "2026-09-22T13:31:34.883589Z",
+              "attributes": {
+                "agent": "account management agent",
+                "tool call id": "adk-0fa2b346-147b-4592-9879-91389c8e3b59",
+                "name": "end_session",
+                "type": "EndSessionTool",
+                "args": {
+                  "params": {},
+                  "session_escalated": false,
+                  "reason": "user got their service plan updated"
+                }
+              },
+              "duration": "0.000364s"
+            }
+          ],
+          "duration": "4.814702s"
+        }
+      }
+    }
+  },
+  {
+    "endSession": {
+      "metadata": {
+        "params": {},
+        "session_escalated": false,
+        "reason": "user got their service plan updated"
+      }
+    }
+  }
+]

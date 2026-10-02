@@ -1,0 +1,501 @@
+```html
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Book an Appointment</title>
+
+    <style>
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+      }
+
+      body {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #f4f4f4;
+        padding: 20px;
+      }
+
+      .form-container {
+        width: 100%;
+        max-width: 450px;
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        margin-bottom: 8px;
+        color: #222;
+      }
+
+      .subtitle {
+        text-align: center;
+        color: #777;
+        margin-bottom: 25px;
+        font-size: 14px;
+      }
+
+      .form-group {
+        margin-bottom: 18px;
+      }
+
+      label {
+        display: block;
+        margin-bottom: 7px;
+        font-weight: bold;
+        color: #333;
+      }
+
+      input {
+        width: 100%;
+        padding: 12px;
+        border: 1px solid #ccc;
+        border-radius: 7px;
+        font-size: 16px;
+        outline: none;
+      }
+
+      input:focus {
+        border-color: #555;
+      }
+
+      button {
+        width: 100%;
+        padding: 13px;
+        border: none;
+        border-radius: 7px;
+        background: #222;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #444;
+      }
+
+      button:disabled {
+        background: #999;
+        cursor: not-allowed;
+      }
+
+      /* Response box */
+
+      .response {
+        display: none;
+        margin-top: 20px;
+        padding: 16px;
+        border-radius: 8px;
+      }
+
+      .success-box {
+        background: #eaf7ee;
+        border: 1px solid #b7dfc1;
+        color: #1d6b32;
+      }
+
+      .error-box {
+        background: #fff1f1;
+        border: 1px solid #efb5b5;
+        color: #9b2222;
+      }
+
+      .response-title {
+        font-weight: bold;
+        margin-bottom: 8px;
+        font-size: 16px;
+      }
+
+      .response-message {
+        line-height: 1.5;
+      }
+
+      /* Alternative slots */
+
+      .alternatives {
+        margin-top: 15px;
+      }
+
+      .alternatives-title {
+        font-weight: bold;
+        margin-bottom: 10px;
+      }
+
+      .slot-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+
+      .slot-button {
+        width: auto;
+        padding: 9px 14px;
+        background: white;
+        color: #222;
+        border: 1px solid #aaa;
+        border-radius: 6px;
+        font-size: 14px;
+      }
+
+      .slot-button:hover {
+        background: #eee;
+      }
+
+      .selected-info {
+        margin-top: 12px;
+        font-size: 13px;
+        color: #555;
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="form-container">
+      <h1>Book an Appointment</h1>
+
+      <p class="subtitle">Olive Dental Clinic</p>
+
+      <form id="appointmentForm">
+        <!-- NAME -->
+
+        <div class="form-group">
+          <label for="name"> Name </label>
+
+          <input type="text" id="name" placeholder="Enter your name" required />
+        </div>
+
+        <!-- PHONE -->
+
+        <div class="form-group">
+          <label for="phone"> Phone </label>
+
+          <input
+            type="tel"
+            id="phone"
+            placeholder="Enter your phone number"
+            required
+          />
+        </div>
+
+        <!-- DATE -->
+
+        <div class="form-group">
+          <label for="preferred_date"> Preferred Date </label>
+
+          <input type="date" id="preferred_date" required />
+        </div>
+
+        <!-- TIME -->
+
+        <div class="form-group">
+          <label for="preferred_time"> Preferred Time </label>
+
+          <input type="time" id="preferred_time" required />
+        </div>
+
+        <!-- SUBMIT -->
+
+        <button type="submit" id="submitBtn">Check Availability</button>
+      </form>
+
+      <!-- SUCCESS RESPONSE -->
+
+      <div id="successResponse" class="response success-box">
+        <div class="response-title">✓ Booking Confirmed</div>
+
+        <div id="successMessage" class="response-message"></div>
+      </div>
+
+      <!-- ERROR RESPONSE -->
+
+      <div id="errorResponse" class="response error-box">
+        <div class="response-title">✕ Time Not Available</div>
+
+        <div id="errorMessage" class="response-message"></div>
+
+        <!-- ALTERNATIVE TIMES -->
+
+        <div id="alternativesContainer" class="alternatives">
+          <div class="alternatives-title">Try one of these times:</div>
+
+          <div id="slotList" class="slot-list"></div>
+
+          <div id="selectedInfo" class="selected-info"></div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      const form = document.getElementById("appointmentForm");
+
+      const submitBtn = document.getElementById("submitBtn");
+
+      const successResponse = document.getElementById("successResponse");
+
+      const errorResponse = document.getElementById("errorResponse");
+
+      const successMessage = document.getElementById("successMessage");
+
+      const errorMessage = document.getElementById("errorMessage");
+
+      const slotList = document.getElementById("slotList");
+
+      const selectedInfo = document.getElementById("selectedInfo");
+
+      /*
+      YOUR N8N WEBHOOK
+    */
+
+      const WEBHOOK_URL =
+        "https://depraved-compacted-giggling.ngrok-free.dev/webhook-test/c2fde3d3-0229-4d27-a96b-1b63dddb4b45";
+
+      /*
+      FORM SUBMISSION
+    */
+
+      form.addEventListener("submit", async function (event) {
+        // Prevent page refresh
+
+        event.preventDefault();
+
+        /*
+        Hide previous responses
+      */
+
+        successResponse.style.display = "none";
+
+        errorResponse.style.display = "none";
+
+        slotList.innerHTML = "";
+
+        selectedInfo.textContent = "";
+
+        /*
+        Get form values
+      */
+
+        const name = document.getElementById("name").value;
+
+        const phone = document.getElementById("phone").value;
+
+        const preferred_date = document.getElementById("preferred_date").value;
+
+        const preferred_time = document.getElementById("preferred_time").value;
+
+        /*
+        Create the JSON that n8n receives
+      */
+
+        const data = {
+          name: name,
+
+          phone: phone,
+
+          preferred_date: preferred_date,
+
+          preferred_time: preferred_time,
+        };
+
+        console.log("Sending to n8n:", data);
+
+        try {
+          /*
+          Disable button while waiting
+        */
+
+          submitBtn.disabled = true;
+
+          submitBtn.textContent = "Checking availability...";
+
+          /*
+          Send data to n8n
+        */
+
+          const response = await fetch(WEBHOOK_URL, {
+            method: "POST",
+
+            headers: {
+              "Content-Type": "application/json",
+            },
+
+            body: JSON.stringify(data),
+          });
+
+          /*
+          Check HTTP response
+        */
+
+          if (!response.ok) {
+            throw new Error("Webhook request failed");
+          }
+
+          /*
+          Convert n8n response into JavaScript object
+        */
+
+          const result = await response.json();
+
+          console.log("Response from n8n:", result);
+
+          /*
+        ======================================
+        SUCCESS
+        ======================================
+        */
+
+          if (result.success === true) {
+            successResponse.style.display = "block";
+
+            successMessage.textContent = result.message;
+
+            /*
+            Reset the form after successful booking
+          */
+
+            form.reset();
+          }
+
+          /*
+        ======================================
+        SLOT UNAVAILABLE
+        ======================================
+        */
+          else if (result.success === false) {
+            errorResponse.style.display = "block";
+
+            /*
+            Show conflict message
+          */
+
+            errorMessage.textContent = result.message;
+
+            /*
+            Get alternative slots
+          */
+
+            const alternatives = result.alternatives;
+
+            /*
+            Make sure alternatives exist
+          */
+
+            if (Array.isArray(alternatives) && alternatives.length > 0) {
+              /*
+              Create a button
+              for every alternative
+            */
+
+              alternatives.forEach(function (slot) {
+                const button = document.createElement("button");
+
+                button.type = "button";
+
+                button.className = "slot-button";
+
+                /*
+                  Handle different
+                  possible slot formats
+                */
+
+                let slotTime = slot;
+
+                /*
+                  If n8n returns an object like:
+
+                  {
+                    time: "10:30"
+                  }
+
+                  then use slot.time
+                */
+
+                if (typeof slot === "object" && slot !== null) {
+                  slotTime =
+                    slot.time ||
+                    slot.start ||
+                    slot.slot ||
+                    JSON.stringify(slot);
+                }
+
+                button.textContent = slotTime;
+
+                /*
+                  When user clicks
+                  an alternative time
+                */
+
+                button.addEventListener("click", function () {
+                  /*
+                      Put the selected
+                      time into the
+                      time input
+                    */
+
+                  document.getElementById("preferred_time").value = slotTime;
+
+                  /*
+                      Tell the user
+                      what was selected
+                    */
+
+                  selectedInfo.textContent = `Selected ${slotTime}. Click "Check Availability" to try this time.`;
+                });
+
+                /*
+                  Add button to page
+                */
+
+                slotList.appendChild(button);
+              });
+            } else {
+              selectedInfo.textContent =
+                "No alternative times are currently available.";
+            }
+          }
+
+          /*
+        ======================================
+        UNKNOWN RESPONSE
+        ======================================
+        */
+          else {
+            throw new Error("Unexpected response from n8n");
+          }
+        } catch (error) {
+          /*
+        ======================================
+        NETWORK / OTHER ERROR
+        ======================================
+        */
+
+          console.error("Error:", error);
+
+          errorResponse.style.display = "block";
+
+          errorMessage.textContent =
+            "Something went wrong while checking availability. Please try again.";
+        } finally {
+          /*
+          Enable button again
+        */
+
+          submitBtn.disabled = false;
+
+          submitBtn.textContent = "Check Availability";
+        }
+      });
+    </script>
+  </body>
+</html>
+```

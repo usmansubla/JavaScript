@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <div>
+      <ul id="images">
+        <li>
+          <img
+            src="https://imgs.search.brave.com/4o2T9nJqN3lhU_5O2_-Eir5Of6xH3MCZ84OaspXdNYo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWFn/ZXMudW5zcGxhc2gu/Y29tL3Bob3RvLTE0/OTc2NzE5NTQxNDYt/NTlhODlmZjYyNmZm/P2ZtPWpwZyZxPTYw/Jnc9MzAwMCZhdXRv/PWZvcm1hdCZmaXQ9/Y3JvcCZpeGxpYj1y/Yi00LjEuMCZpeGlk/PU0zd3hNakEzZkRC/OE1IeHpaV0Z5WTJo/OE1UQjhmR1pwYzJo/OFpXNThNSHg4TUh4/OGZEQT0"
+            alt=""
+            id="fish1"
+            width="300px"
+          />
+        </li>
+        <li>
+          <img
+            src="https://imgs.search.brave.com/9m1kawTm6eU9fxB7y2hVVJlX8LQmdiF2xlJHA2VxUvQ/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pLnBp/bmltZy5jb20vb3Jp/Z2luYWxzL2I1LzZi/LzgzL2I1NmI4MzBi/NzUwMTNiZjgxNjIy/MTZiNjNmMTUxOTRh/LmpwZw"
+            id="fish2"
+            alt=""
+            width="300px"
+          />
+        </li>
+        <li>
+          <img
+            src="https://imgs.search.brave.com/JzCD12H6C9waM4NmOMeANjyslH3UQ9t8jXYXNcNvdPU/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA3LzE0Lzc5LzY5/LzM2MF9GXzcxNDc5/NjkwM19JTjJXbExF/Z2hPNXdWdE1ueW9E/eXNPQ04ydHRxRk9K/aS5qcGc"
+            alt=""
+            width="300px"
+            id="fish3"
+          />
+        </li>
+      </ul>
+    </div>
+  </body>
+  <script>
+    // const images = document.querySelector("#images");
+    // images.addEventListener("click", function (e) {
+    //   console.log("ul clicked");
+    // });
+
+    // const fish = document.querySelector("#fish1");
+    // fish.addEventListener("click", function (e) {
+    //   e.stopPropagation();
+    //   console.log("fish clicked");
+    // });
+
+    const images=document.querySelector("#images")
+    images.addEventListener("click",function(e){
+console.log(e.target.id)
+console.log(e.target.tagName)
+if(e.target.tagName==="IMG"){
+let rem=e.target.parentNode
+rem.parentNode.removeChild(rem)
+// rem.remove()
+
+}
+
+        // if(e.target)
+    })
+    // event propogation and event bubbling ko nazar deni hai
+  </script>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM</title>
+    <style>
+      .body {
+        background: gray;
+        color: rgb(218, 209, 226);
+      }
+    </style>
+  </head>
+  <body class="body">
+    <div>
+      <h1 id="title" class="heading">
+        THis is a test <span style="display: none">this is a span</span>
+        <p class="pa">THIS IS A PARAGRAPH</p>
+      </h1>
+      <!-- // jab texct content hota hai tab hidden b dikhta hai jab inner text hota hai tab srf jo display hai wo return hota hai innerHTMl mai poorea html dikhta hai -->
+
+      <!-- <ul>
+        <li>Lorem, ipsum dolor.</li>
+        <li>Lorem, ipsum dolor.</li>
+        <li>Lorem, ipsum dolor.</li>
+
+        <div class="parent"> Parent
+          
+            <div class="day">monday</div>
+            <div class="day">tuesday</div>
+            <div class="day">wednesday</div>
+          
+        </div>
+      </ul> -->
+    </div>
+    <ul class="language">
+      <li>javascript</li>
+      <li>python</li>
+      <li>cpp</li>
+      <li>golang</li>
+    </ul>
+  </body>
+  <script>
+    // function addLang(lango){
+    //   const li=document.querySelector("li:nth-child(2)")
+    //   li.innerHTML= `${lango}`
+
+    // }
+    // addLang("p")
+
+// add
+    function newLi(li) {
+      const newL = document.createElement("li");
+      newL.innerHTML = `${li}`;
+      document.querySelector(".language").appendChild(newL);
+    }
+
+    // newLi("cppp");
+    // newLi("swift");
+
+    function optLan(a){
+      const li = document.createElement("li")
+      li.appendChild(document.createTextNode(a))
+      document.querySelector(".language").appendChild(li);
+    }
+// optLan("ruby") 
+// optLan("java") 
+
+
+// edit//
+
+const li= document.querySelector("li:nth-child(2)")
+const Nl=document.createElement("li")
+Nl.appendChild(document.createTextNode("sushi"))
+li.replaceWith(Nl)
+
+// delete
+const loi= document.querySelector("li:last-child")
+// loi.remove()
+
+    // const parent= document.querySelector(".parent")
+    // console.log(parent)
+    // console.log(parent.children[2].innerHTML)
+
+    // for (let index = 0; index < parent.children.length; index++) {
+    //   console.log(parent.children[index].innerHTML)
+
+    // }
+    // const day=document.querySelector(".day")
+    // console.log(day.innerHTML)
+    // console.log(day.parentElement.innerHTML)
+    // console.log(day.nextElementSibling.innerText
+    // // firstElementChild and last
+    // )
+    // console.log(parent.childNodes)
+
+    const div = document.createElement("div");
+    console.log(div);
+    div.className = "myClass";
+    div.id = "ID";
+    // div.innerText="this is a div"
+    div.setAttribute("titile", "new");
+    const add = document.createTextNode("usman");
+    div.appendChild(add);
+    div.style.color = "red";
+    div.style.backgroundColor = "black";
+    document.body.appendChild(div);
+  </script>
+</html>

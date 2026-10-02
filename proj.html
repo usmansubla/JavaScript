@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .button{
+            width: 200px;
+            height: 200px;
+            background-color: red;
+            margin: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div style="display: flex;">
+        <div class="button" id="gray"></div>
+        <div class="button" id="pink"></div>
+        <div class="button" id="blue"></div>
+        <div class="button" id="red"></div>
+    </div>
+    <script>
+    const buttons= document.querySelectorAll(".button")
+    // console.log(buttons)
+ buttons.forEach((button)=>{
+button.addEventListener("click",function(e){
+   
+    console.log(e);
+    
+if (e.target.id==="pink") {
+    document.body.style.backgroundColor="pink"
+    
+} else {
+     document.body.style.backgroundColor="green"
+}
+})
+    })
+    </script>
+</body>
+</html>

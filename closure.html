@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button id="bt">orange</button>
+    <button id="bt2">green</button>
+</body>
+<script>
+
+    function Color(color){
+       
+        return function(){
+ document.body.style.background=`${color}`
+        }
+    }
+    document.querySelector("#bt").onclick=Color("orange")
+    document.querySelector("#bt2").onclick=Color("green")
+</script>
+</html>

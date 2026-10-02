@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <button>click me</button>
+</body>
+<script>
+    class react{
+        constructor(){
+            this.username="usman"
+            this.rollno="9th"
+
+
+            document.querySelector("button")
+            .addEventListener("click",this.handleclick.bind(this))
+        }
+
+
+handleclick(){
+    console.log("button clicked");
+    console.log(this);
+    
+    
+}
+
+
+    }
+    const chai=new react()
+    // chai.handleclick()
+</script>
+</html>

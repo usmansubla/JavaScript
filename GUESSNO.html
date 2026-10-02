@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Number Guessing Game</title>
+
+        <style>
+          * {
+            box-sizing: border-box;
+          }
+
+          body {
+            background-color: #212121;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+          }
+
+          #wrapper {
+            width: 450px;
+            margin: 100px auto;
+            padding: 30px;
+            text-align: center;
+            background-color: #333;
+            border-radius: 10px;
+          }
+
+          h1 {
+            font-size: 30px;
+            margin-bottom: 20px;
+          }
+
+          p {
+            font-size: 16px;
+            line-height: 1.5;
+          }
+
+          .form {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+            margin-top: 25px;
+          }
+
+          #guess {
+            font-size: 24px;
+            font-weight: bold;
+          }
+
+          .guessField {
+            width: 200px;
+            height: 40px;
+            padding: 8px;
+            font-size: 18px;
+            text-align: center;
+            border: none;
+            border-radius: 5px;
+          }
+
+          .guessSubmit {
+            width: 150px;
+            height: 40px;
+            font-size: 16px;
+            background-color: #666;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+          }
+
+          .guessSubmit:hover {
+            background-color: #888;
+          }
+
+          .resultParas {
+            margin-top: 30px;
+          }
+
+          .guesses {
+            font-weight: bold;
+          }
+
+          .lastResult {
+            font-weight: bold;
+          }
+
+          .lowOrHi {
+            font-size: 18px;
+            font-weight: bold;
+          }
+        </style>
+      </head>
+
+      <body>
+        <div id="wrapper">
+          <h1>Number guessing game</h1>
+
+          <p>Try and guess a random number between 1 and 100.</p>
+
+          <p>You have 10 attempts to guess the right number.</p>
+
+          <br />
+
+          <form class="form">
+            <label for="guessField" id="guess"> Guess a number </label>
+
+            <input type="text" id="guessField" class="guessField" />
+
+            <input
+              type="submit"
+              id="subt"
+              value="Submit guess"
+              class="guessSubmit"
+            />
+          </form>
+
+          <div class="resultParas">
+            <p>
+              Previous Guesses:
+              <span class="guesses"></span>
+            </p>
+
+            <p>
+              Guesses Remaining:
+              <span class="lastResult">10</span>
+            </p>
+
+            <p class="lowOrHi"></p>
+          </div>
+        </div>
+      </body>
+
+      <script>
+        let RandomNumber = parseInt(Math.random() * 100 + 1);
+        const sumbit = document.querySelector("#subt");
+        const userInput = document.querySelector("#guessField");
+        const guessSlot = document.querySelector(".guesses");
+        const Remaining = document.querySelector(".lastResult");
+        const lowOrHi = document.querySelector(".lowOrHi");
+        const startOver = document.querySelector(".resultParas");
+
+        const p = document.createElement("p");
+
+        let prevGuess = [];
+        let numGuess = 1;
+        let playGame = true;
+
+        
+        if (playGame) {
+          sumbit.addEventListener("click", function (e) {
+            e.preventDefault();
+            const guess = parseInt(userInput.value);
+            console.log(guess);
+            validateGuess(guess);
+          });
+        }
+
+        function validateGuess(guess) {
+          //
+          if (isNaN(guess)) {
+            alert(`enter a valid number`);
+            userInput.value = ""
+
+          } else if (guess < 1 || guess > 100) {
+            alert(`enter a number in range`);
+          } else {
+            prevGuess.push(guess);
+            if (numGuess === 11) {
+              displayGuess(guess);
+              displayMessage(`game over`);
+              endGame();
+            } else {
+              displayGuess(guess);
+              checkGuess(guess);
+            }
+          }
+        }
+        function checkGuess(guess) {
+          //
+          if (guess === RandomNumber) {
+            displayMessage(`you guessed it right`);
+            endGame();
+          } else if (guess < RandomNumber) {
+            displayMessage(`number guessed is low`);
+          } else {
+            displayMessage(`number guessed is high`);
+          }
+        }
+
+        function displayMessage(message) {
+          //
+          lowOrHi.innerHTML = `<h2> ${message} </h2>`;
+        }
+        function displayGuess(guess) {
+          //
+          userInput.value = "";
+          guessSlot.innerHTML += `${guess} `;
+          numGuess++;
+          Remaining.innerHTML = ` ${11 - numGuess} `;
+        }
+        function endGame() {
+          //
+          userInput.value=''
+          userInput.setAttribute("disabled","")
+          p.classList.add('button')
+          p.innerHTML=`<h2 id="newGame">start new game<h2>`
+            startOver.appendChild(p)
+            playGame=false
+            newGame()
+        }
+        function newGame() {
+          //
+          const newGameButton=document.querySelector("#newGame")
+          newGameButton.addEventListener("click",function(){
+
+            RandomNumber=parseInt(Math.random() * 100 + 1);
+            prevGuess=[]
+            numGuess=1
+            guessSlot.innerHTML=''
+            playGame=true
+           Remaining.innerHTML = ` ${11 - numGuess} `;
+           userInput.removeAttribute("disabled")
+           startOver.removeChild(p)
+          })
+        }
+      </script>
+    </html>
+  </body>
+</html>
